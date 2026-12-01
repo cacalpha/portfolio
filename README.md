@@ -1,51 +1,95 @@
-# Luan Medeiros — Desenvolvedor Full Stack
+# Luan Medeiros: sites, sistemas e agentes de IA
 
-Desenvolvedor em Palhoça, Santa Catarina. Crio sites, sistemas sob medida e automações com inteligência artificial para resolver problemas reais de negócio.
-
-Comecei no marketing digital (copywriting, infoprodutos e afiliados). Foi ali que aprendi a olhar para o problema do cliente e para a venda, e também onde percebi que queria construir a solução. Aprendi programação criando projetos na prática. Meu primeiro projeto foi um agente de IA de prospecção. Uso IA como ferramenta de desenvolvimento no dia a dia.
-
-**Tecnologias:** JavaScript, TypeScript, React, Next.js, Supabase, Prisma, Tailwind CSS, HTML, CSS, Python, integração com WhatsApp e APIs de IA.
+Palhoça, Santa Catarina. Crio sites, sistemas e agentes de IA com **Claude e n8n**. Desenvolvo com apoio de IA: eu defino o que precisa ser feito, direciono, testo e corrijo. Ainda dependo da IA para escrever o código e quero evoluir nisso dentro de uma equipe.
 
 **Contato:** [LinkedIn](https://www.linkedin.com/in/luan-medeiros-bb415b43b/)
 
-> O código de cada projeto fica em repositórios privados, porque tem dados e integrações de clientes. Posso mostrar o funcionamento e o código em uma conversa.
+**Ver os projetos:** [CRM com agente de IA](#crm) · [Mapa interativo](#mapa) · [Agente de day trade](#trade) · [Login e ranking](#ranking) · [Sites](#sites)
+
+**Ferramentas:** Claude, n8n, agentes de IA. **Presentes nos projetos:** JavaScript, TypeScript, React, Next.js, Tailwind CSS, Supabase, Prisma, Python, integração com WhatsApp.
+
+> As telas abaixo são dos próprios sistemas. Onde há cadastro de pessoas ou empresas, usei **dados fictícios**. O código fica em repositórios privados; posso mostrar o funcionamento em uma conversa.
 
 ---
 
-## Projetos
+<a id="crm"></a>
 
-### 1. CRM de prospecção com agente de IA
-Agente de inteligência artificial que prospecta e conversa com clientes por WhatsApp para pequenos negócios. Lê informações públicas do negócio (Google Maps e Instagram) para personalizar o primeiro contato e conduz a conversa em etapas, da descoberta até a proposta. Possui um modo para o mercado dos EUA, em inglês.
-- **Tecnologias:** Next.js, React, TypeScript, Prisma, Tailwind CSS, Zod, integração com WhatsApp e IA generativa.
-- **Foi o meu primeiro projeto** de programação.
-- **Código:** privado.
+## 1. CRM de prospecção com agente de IA
 
-### 2. Mapa interativo com importação de dados
-Site que mostra um mapa interativo e vai se preenchendo conforme dados novos são importados e tratados por um fluxo automatizado.
-- **Tecnologias:** JavaScript, Supabase, rotas de API e deploy na Vercel.
-- **Site:** [fill-the-map-usa.vercel.app](https://fill-the-map-usa.vercel.app)
-- **Código:** privado.
+Busca empresas por cidade e nicho, avalia cada uma e um agente de IA conversa com elas pelo WhatsApp usando dados públicos do negócio. Foi o meu primeiro projeto e já fez vendas.
 
-### 3. Agente de day trade (somente análise e simulação)
-Sistema com vários agentes de IA que analisa o mercado de criptomoedas, monta um plano de operação com risco definido e registra operações **simuladas** em um livro-caixa à prova de adulteração. **Nunca opera com dinheiro real.** O padrão do agente é "não operar" quando não há vantagem clara.
-- **O que mostra:** regras explícitas para o agente, dados reais de mercado (Binance, CoinGecko, DexScreener, GoPlus), carteira simulada com taxas e derrapagem, e medição honesta dos resultados. Os resultados simulados atuais são de amostra pequena e negativos, e o projeto diz isso: é um laboratório para medir agentes, não uma promessa de lucro.
-- **Tecnologias:** Python, agentes de IA, APIs públicas de mercado.
-- **Código:** privado.
+Next.js · React · TypeScript · Prisma · Google Maps API · WhatsApp
 
-### 4. Aplicativo web com login, pontuação e ranking
-Aplicativo com cadastro e login de usuários, sistema de pontos (XP) e página de ranking.
-- **Tecnologias:** Next.js, React, TypeScript, Tailwind CSS e Supabase (autenticação e banco de dados com regras de acesso por linha).
-- **Código:** privado.
+**Painel com funil e receita**
 
-### 5. Sites e páginas para negócios locais
-Mais de 15 sites e páginas de apresentação para pequenos negócios (alimentação, floricultura, estética automotiva, festas, marcenaria, saúde), cada um com um conceito visual próprio, animações e foco em desempenho e uso no celular.
-- **Tecnologias:** Next.js, React, Tailwind CSS, animações com Framer Motion, HTML e CSS.
-- **Como trabalho:** começo pelo problema do cliente e pelo que ele vende, depois escolho o conceito, o visual e a tecnologia.
-- **Sites de clientes:** mostro mediante autorização de cada cliente.
+![Painel do CRM](img/crm-painel.jpg)
+
+**Leads com nota e status**
+
+![Lista de leads](img/crm-leads.jpg)
+
+**Conversa do agente com um cliente**
+
+![Conversa do agente](img/crm-conversa.jpg)
 
 ---
 
-## Como eu trabalho
-- Começo cada projeto pelo problema, não pela tecnologia.
-- Entrego em etapas curtas, com escopo, prazo e valor combinados por escrito.
-- Meço o resultado e explico limites com honestidade.
+<a id="mapa"></a>
+
+## 2. Mapa interativo com importação de dados
+
+Mapa dos Estados Unidos que vai se preenchendo com mais de 22 mil registros, com rotina automatizada de importação.
+
+JavaScript · Supabase · rotas de API
+
+### [Abrir o mapa](https://cacalpha.github.io/fill-the-map-usa/)
+
+[![Mapa interativo](img/mapa.jpg)](https://cacalpha.github.io/fill-the-map-usa/)
+
+---
+
+<a id="trade"></a>
+
+## 3. Agente de day trade (somente simulação)
+
+Vários agentes de IA analisam o mercado de criptomoedas, montam um plano com risco definido e registram operações **simuladas**. Nunca opera com dinheiro real. Os resultados até aqui são de amostra pequena e estão negativos: é um laboratório para medir agentes.
+
+Python · agentes de IA · APIs públicas de mercado
+
+![Painel da mesa de simulação](img/day-trade.jpg)
+
+---
+
+<a id="ranking"></a>
+
+## 4. Aplicativo com login, pontos e ranking
+
+Cadastro e login, pontos por compra e por indicação, níveis com prêmios, ranking e área de administrador. Feito para um clube de membros de uma loja (aqui sem a marca e com nomes fictícios).
+
+Next.js · TypeScript · Supabase (PostgreSQL com regras de acesso por linha)
+
+![Ranking](img/app-ranking.jpg)
+
+![Conta do membro](img/app-conta.jpg)
+
+---
+
+<a id="sites"></a>
+
+## 5. Sites para negócios locais
+
+Mais de 15 sites de demonstração para negócios reais (alimentação, floricultura, estética automotiva, festas, marcenaria, saúde), cada um com um conceito próprio e foco no celular. São **prévias**, criadas para apresentar a ideia ao negócio.
+
+Next.js · React · Tailwind CSS · HTML e CSS
+
+**Estética automotiva**
+
+![Prévia de estética automotiva](img/site-estetica.jpg)
+
+**Buffet de churrasco**
+
+![Prévia de buffet de churrasco](img/site-churrasco.jpg)
+
+**Lavação de carros**
+
+![Prévia de lavação](img/site-lavacao.jpg)
